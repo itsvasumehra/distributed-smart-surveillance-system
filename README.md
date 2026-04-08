@@ -333,3 +333,4 @@ MAX_INTERVAL=8
 ## License
 
 MIT — feel free to use this as a base for your own IoT/surveillance projects.
+"# distributed-smart-surveillance-system" 
